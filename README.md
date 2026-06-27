@@ -22,7 +22,7 @@
 
 ```bash
 git clone https://github.com/DepartmentOfSoftwareEngineeringFEFU/B9122-09.03.04-Ivanov-Medushevskaya.git
-cd form_constructor
+cd B9122-09.03.04-Ivanov-Medushevskaya
 ```
 
 
